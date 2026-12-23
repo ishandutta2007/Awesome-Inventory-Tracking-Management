@@ -225,3 +225,12 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 - **[NocoDB (`nocodb/nocodb`)](https://github.com)** and **[Baserow (`bram2w/baserow`)](https://github.com)** for building custom collaborative stock trackers, supplier catalogs, and mobile barcode forms over SQL databases.
 
 - **[n8n (`n8n-io/n8n`)](https://github.com)** for syncing inventory stock levels in real time across Shopify, WooCommerce, Amazon SP-API, InvenTree, and ERPNext.
+
+## Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Inventory-Tracking-Management&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Inventory-Tracking-Management_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Inventory-Tracking-Management_growth.svg">
+  </picture>
+</a>
