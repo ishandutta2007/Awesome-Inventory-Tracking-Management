@@ -71,76 +71,76 @@ The global inventory management software market is estimated at **$3.44B–$3.9B
 
 ## 🧑‍💻 Open-Source GitHub Projects
 
-- **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
+- **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** [![GitHub_Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Fair-code workflow automation platform for syncing inventory stock levels in real time across Shopify, WooCommerce, Amazon SP-API, InvenTree, and ERPNext.
 
-- **[NocoDB (`nocodb/nocodb`)](https://github.com/nocodb/nocodb)** [![GitHub stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
+- **[NocoDB (`nocodb/nocodb`)](https://github.com/nocodb/nocodb)** [![GitHub_Stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
   AGPL-3.0 open-source Airtable alternative for building custom collaborative stock trackers, supplier catalogs, and mobile barcode forms over SQL databases.
 
-- **[Odoo Community Inventory (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo Community Inventory (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   LGPL-3.0 modular open-source ERP and double-entry Warehouse Management System (WMS) offering putaway rules, cross-docking, drop-shipping, barcode scanning, and lot/expiry tracking.
 
-- **[ERPNext Inventory & Warehouse (`frappe/erpnext`)](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+- **[ERPNext Inventory & Warehouse (`frappe/erpnext`)](https://github.com/frappe/erpnext)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
   GPL-3.0 100% open-source ERP and multi-warehouse stock system supporting serial/batch traceability, FIFO/Moving Average valuation, automated reorder levels, pick lists, and mobile barcode scanning.
 
-- **[Medusa (`medusajs/medusa`)](https://github.com/medusajs/medusa)** [![GitHub stars](https://img.shields.io/github/stars/medusajs/medusa?style=social&color=white)](https://github.com/medusajs/medusa/stargazers)  
+- **[Medusa (`medusajs/medusa`)](https://github.com/medusajs/medusa)** [![GitHub_Stars](https://img.shields.io/github/stars/medusajs/medusa?style=social&color=white)](https://github.com/medusajs/medusa/stargazers)  
   MIT-licensed headless open-source commerce platform providing multi-warehouse inventory reservations, SKU stock locations, and order fulfillment APIs.
 
-- **[Bagisto (`bagisto/bagisto`)](https://github.com/bagisto/bagisto)** [![GitHub stars](https://img.shields.io/github/stars/bagisto/bagisto?style=social&color=white)](https://github.com/bagisto/bagisto/stargazers)  
+- **[Bagisto (`bagisto/bagisto`)](https://github.com/bagisto/bagisto)** [![GitHub_Stars](https://img.shields.io/github/stars/bagisto/bagisto?style=social&color=white)](https://github.com/bagisto/bagisto/stargazers)  
   MIT-licensed Laravel e-commerce and multi-warehouse inventory platform supporting multi-channel stock sources, product variants, and order fulfillment.
 
-- **[Saleor (`saleor/saleor`)](https://github.com/saleor/saleor)** [![GitHub stars](https://img.shields.io/github/stars/saleor/saleor?style=social&color=white)](https://github.com/saleor/saleor/stargazers)  
+- **[Saleor (`saleor/saleor`)](https://github.com/saleor/saleor)** [![GitHub_Stars](https://img.shields.io/github/stars/saleor/saleor?style=social&color=white)](https://github.com/saleor/saleor/stargazers)  
   BSD-3-Clause GraphQL-first headless commerce platform with multi-warehouse stock allocation, click-and-collect, and fulfillment workflows.
 
-- **[Snipe-IT (`grokability/snipe-it`)](https://github.com/grokability/snipe-it)** [![GitHub stars](https://img.shields.io/github/stars/grokability/snipe-it?style=social&color=white)](https://github.com/grokability/snipe-it/stargazers)  
+- **[Snipe-IT (`grokability/snipe-it`)](https://github.com/grokability/snipe-it)** [![GitHub_Stars](https://img.shields.io/github/stars/grokability/snipe-it?style=social&color=white)](https://github.com/grokability/snipe-it/stargazers)  
   AGPL-3.0 open-source asset and consumables inventory platform featuring QR/barcode label generation, stock checkout workflows, and low-quantity alerts.
 
-- **[Aureus ERP (`aureuserp/aureuserp`)](https://github.com/aureuserp/aureuserp)** [![GitHub stars](https://img.shields.io/github/stars/aureuserp/aureuserp?style=social&color=white)](https://github.com/aureuserp/aureuserp/stargazers)  
+- **[Aureus ERP (`aureuserp/aureuserp`)](https://github.com/aureuserp/aureuserp)** [![GitHub_Stars](https://img.shields.io/github/stars/aureuserp/aureuserp?style=social&color=white)](https://github.com/aureuserp/aureuserp/stargazers)  
   MIT-licensed modern open-source ERP built on Laravel and FilamentPHP covering modular multi-warehouse inventory, purchasing, sales orders, and stock transfers.
 
-- **[Akaunting (`akaunting/akaunting`)](https://github.com/akaunting/akaunting)** [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
+- **[Akaunting (`akaunting/akaunting`)](https://github.com/akaunting/akaunting)** [![GitHub_Stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
   GPL-3.0 open-source accounting and inventory management software for small businesses with item tracking, purchase/sales orders, and COGS reporting.
 
-- **[Grocy (`grocy/grocy`)](https://github.com/grocy/grocy)** [![GitHub stars](https://img.shields.io/github/stars/grocy/grocy?style=social&color=white)](https://github.com/grocy/grocy/stargazers)  
+- **[Grocy (`grocy/grocy`)](https://github.com/grocy/grocy)** [![GitHub_Stars](https://img.shields.io/github/stars/grocy/grocy?style=social&color=white)](https://github.com/grocy/grocy/stargazers)  
   MIT-licensed self-hosted ERP and inventory manager for consumables, kitchens, labs, and small workshops featuring barcode scanning, expiration tracking, and stock forecasting.
 
-- **[InvenTree (`inventree/InvenTree`)](https://github.com/inventree/InvenTree)** [![GitHub stars](https://img.shields.io/github/stars/inventree/InvenTree?style=social&color=white)](https://github.com/inventree/InvenTree/stargazers)  
+- **[InvenTree (`inventree/InvenTree`)](https://github.com/inventree/InvenTree)** [![GitHub_Stars](https://img.shields.io/github/stars/inventree/InvenTree?style=social&color=white)](https://github.com/inventree/InvenTree/stargazers)  
   MIT-licensed Python/Django open-source inventory management and stock control platform featuring multi-location warehousing, barcode/QR scanning, supplier pricing, BOMs, and iOS/Android mobile apps.
 
-- **[Homebox (`sysadminsmedia/homebox`)](https://github.com/sysadminsmedia/homebox)** [![GitHub stars](https://img.shields.io/github/stars/sysadminsmedia/homebox?style=social&color=white)](https://github.com/sysadminsmedia/homebox/stargazers)  
+- **[Homebox (`sysadminsmedia/homebox`)](https://github.com/sysadminsmedia/homebox)** [![GitHub_Stars](https://img.shields.io/github/stars/sysadminsmedia/homebox?style=social&color=white)](https://github.com/sysadminsmedia/homebox/stargazers)  
   AGPL-3.0 ultra-fast, lightweight Go and Vue inventory and asset organization system (Sortly alternative) featuring QR label printing, hierarchical locations, warranties, and photo attachments.
 
-- **[Dolibarr ERP/CRM (`Dolibarr/dolibarr`)](https://github.com/Dolibarr/dolibarr)** [![GitHub stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers)  
+- **[Dolibarr ERP/CRM (`Dolibarr/dolibarr`)](https://github.com/Dolibarr/dolibarr)** [![GitHub_Stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers)  
   GPL-3.0 modular PHP open-source ERP/CRM offering multi-warehouse stock movements, serial/lot number tracking, reorder thresholds, supplier purchase orders, and invoicing.
 
-- **[html5-qrcode (`mebjas/html5-qrcode`)](https://github.com/mebjas/html5-qrcode)** [![GitHub stars](https://img.shields.io/github/stars/mebjas/html5-qrcode?style=social&color=white)](https://github.com/mebjas/html5-qrcode/stargazers)  
+- **[html5-qrcode (`mebjas/html5-qrcode`)](https://github.com/mebjas/html5-qrcode)** [![GitHub_Stars](https://img.shields.io/github/stars/mebjas/html5-qrcode?style=social&color=white)](https://github.com/mebjas/html5-qrcode/stargazers)  
   Apache-2.0 cross-platform browser and mobile barcode/QR code scanning library powering custom web-based warehouse picking and cycle-counting apps.
 
-- **[Bigcapital (`bigcapitalhq/bigcapital`)](https://github.com/bigcapitalhq/bigcapital)** [![GitHub stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers)  
+- **[Bigcapital (`bigcapitalhq/bigcapital`)](https://github.com/bigcapitalhq/bigcapital)** [![GitHub_Stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers)  
   AGPL-3.0 self-hosted double-entry accounting and inventory software tracking stock valuations, purchase bills, sales invoices, and COGS automatically.
 
-- **[Metasfresh (`metasfresh/metasfresh`)](https://github.com/metasfresh/metasfresh)** [![GitHub stars](https://img.shields.io/github/stars/metasfresh/metasfresh?style=social&color=white)](https://github.com/metasfresh/metasfresh/stargazers)  
+- **[Metasfresh (`metasfresh/metasfresh`)](https://github.com/metasfresh/metasfresh)** [![GitHub_Stars](https://img.shields.io/github/stars/metasfresh/metasfresh?style=social&color=white)](https://github.com/metasfresh/metasfresh/stargazers)  
   GPL-2.0 high-volume Java open-source ERP and WMS engineered for wholesale distribution, handling units (HU), pallet tracking, EDI orders, and multi-warehouse logistics.
 
-- **[Part-DB (`Part-DB/Part-DB-server`)](https://github.com/Part-DB/Part-DB-server)** [![GitHub stars](https://img.shields.io/github/stars/Part-DB/Part-DB-server?style=social&color=white)](https://github.com/Part-DB/Part-DB-server/stargazers)  
+- **[Part-DB (`Part-DB/Part-DB-server`)](https://github.com/Part-DB/Part-DB-server)** [![GitHub_Stars](https://img.shields.io/github/stars/Part-DB/Part-DB-server?style=social&color=white)](https://github.com/Part-DB/Part-DB-server/stargazers)  
   AGPL-3.0 open-source inventory management system built with Symfony/PHP for tracking components, spare parts, storage bins, suppliers, and barcode labels.
 
-- **[Apache OFBiz (`apache/ofbiz-framework`)](https://github.com/apache/ofbiz-framework)** [![GitHub stars](https://img.shields.io/github/stars/apache/ofbiz-framework?style=social&color=white)](https://github.com/apache/ofbiz-framework/stargazers)  
+- **[Apache OFBiz (`apache/ofbiz-framework`)](https://github.com/apache/ofbiz-framework)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/ofbiz-framework?style=social&color=white)](https://github.com/apache/ofbiz-framework/stargazers)  
   Apache-2.0 enterprise automation framework providing multi-facility warehouse management, pick/pack fulfillment, ATP/QOH stock reservations, and e-commerce catalog sync.
 
-- **[OpenBoxes (`openboxes/openboxes`)](https://github.com/openboxes/openboxes)** [![GitHub stars](https://img.shields.io/github/stars/openboxes/openboxes?style=social&color=white)](https://github.com/openboxes/openboxes/stargazers)  
+- **[OpenBoxes (`openboxes/openboxes`)](https://github.com/openboxes/openboxes)** [![GitHub_Stars](https://img.shields.io/github/stars/openboxes/openboxes?style=social&color=white)](https://github.com/openboxes/openboxes/stargazers)  
   EPL-1.0 open-source supply chain and warehouse inventory management system built for healthcare and humanitarian distribution with cold-chain lot/expiry tracking and picklists.
 
-- **[iDempiere (`idempiere/idempiere`)](https://github.com/idempiere/idempiere)** [![GitHub stars](https://img.shields.io/github/stars/idempiere/idempiere?style=social&color=white)](https://github.com/idempiere/idempiere/stargazers)  
+- **[iDempiere (`idempiere/idempiere`)](https://github.com/idempiere/idempiere)** [![GitHub_Stars](https://img.shields.io/github/stars/idempiere/idempiere?style=social&color=white)](https://github.com/idempiere/idempiere/stargazers)  
   GPL-2.0 enterprise Java open-source ERP/SCM platform offering multi-warehouse locator bins, attribute set instances (lot/serial/expiry), landed costs, and cycle counting.
 
-- **[BWIPP - Barcode Writer in Pure PostScript (`bwipp/postscriptbarcode`)](https://github.com/bwipp/postscriptbarcode)** [![GitHub stars](https://img.shields.io/github/stars/bwipp/postscriptbarcode?style=social&color=white)](https://github.com/bwipp/postscriptbarcode/stargazers)  
+- **[BWIPP - Barcode Writer in Pure PostScript (`bwipp/postscriptbarcode`)](https://github.com/bwipp/postscriptbarcode)** [![GitHub_Stars](https://img.shields.io/github/stars/bwipp/postscriptbarcode?style=social&color=white)](https://github.com/bwipp/postscriptbarcode/stargazers)  
   MIT-licensed library for generating 100+ 1D/2D industrial barcode symbologies (GS1-128, DataMatrix, QR, EAN/UPC) for warehouse labels.
 
-- **[OCA Stock Logistics Warehouse (`OCA/stock-logistics-warehouse`)](https://github.com/OCA/stock-logistics-warehouse)** [![GitHub stars](https://img.shields.io/github/stars/OCA/stock-logistics-warehouse?style=social&color=white)](https://github.com/OCA/stock-logistics-warehouse/stargazers)  
+- **[OCA Stock Logistics Warehouse (`OCA/stock-logistics-warehouse`)](https://github.com/OCA/stock-logistics-warehouse)** [![GitHub_Stars](https://img.shields.io/github/stars/OCA/stock-logistics-warehouse?style=social&color=white)](https://github.com/OCA/stock-logistics-warehouse/stargazers)  
   Odoo Community Association modules adding advanced bin locations, wave picking, and warehouse KPIs.
 
-- **[Tryton (`tryton/tryton`)](https://github.com/tryton/tryton)** [![GitHub stars](https://img.shields.io/github/stars/tryton/tryton?style=social&color=white)](https://github.com/tryton/tryton/stargazers)  
+- **[Tryton (`tryton/tryton`)](https://github.com/tryton/tryton)** [![GitHub_Stars](https://img.shields.io/github/stars/tryton/tryton?style=social&color=white)](https://github.com/tryton/tryton/stargazers)  
   GPL-3.0 modular Python open-source business platform featuring double-entry stock moves, lot traceability, consignment stock, drop-shipping, and automated procurement.
 
 ## 📈 Star History
@@ -154,3 +154,12 @@ Thank you for exploring **Awesome Inventory Tracking & Management**! 🙏 If you
 - 📢 **Sharing** it with your team or community
 
 ☕ **Buy me a coffee / Sponsor:** [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)
+
+## Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Inventory-Tracking-Management&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Inventory-Tracking-Management_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Inventory-Tracking-Management_growth.svg">
+  </picture>
+</a>
