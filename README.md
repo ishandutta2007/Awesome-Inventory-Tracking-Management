@@ -66,6 +66,7 @@ The global inventory management software market is estimated at **$3.44B–$3.9B
 | **[Cin7 (Cin7 Core / DEAR Systems & Cin7 Omni)](https://cin7.com)** | Connected inventory management and ERP platform uniting multi-warehouse stock control, EDI, POS, 3PL integrations, and B2B/e-commerce order routing. | $349/mo (Cin7 Core Standard, 5 users & 6,000 orders/yr) | **14-day free trial** (no free forever plan) | ~$35M–$40M est. ARR (PE-backed by Rubicon Technology Partners) |
 | **[Ordoro](https://ordoro.com)** | E-commerce inventory management, dropshipping, and multi-carrier shipping platform syncing stock counts across Shopify, Amazon, eBay, and WooCommerce. | $59/mo (Shipping Advanced) / $349/mo (Inventory Advanced) | **Free Forever (Shipping Essentials):** 100 shipping labels/mo, 1 user, 1 sales channel, 1 location | ~$10M–$17M est. valuation (~$3.4M–$3.8M est. ARR) |
 | **[inFlow Inventory](https://inflowinventory.com)** | Inventory, barcode scanning, and order management suite designed for wholesalers, retailers, and light manufacturers with mobile barcode hardware support. | $99–$129/mo (Lite, ~2 users & 1 location) | **14-day free trial** (no free forever plan) | Undisclosed (bootstrapped private company) |
+| logiciel-gestion-de-stock.fr | Online stock management for small shops, craftspeople and associations (in French): tracks stock in/out and inventories, per-product alert thresholds, continuous stock valuation, mobile-friendly. | See https://logiciel-gestion-de-stock.fr/ | Free plan limited by number of products | Small independent vendor |
 
 
 
